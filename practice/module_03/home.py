@@ -1,3 +1,5 @@
+from dataclasses import dataclass
+
 
 class Home:
     def __init__(self, listing_id,district,living_area,price):
